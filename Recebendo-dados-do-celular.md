@@ -7,7 +7,7 @@ Para utilizar os nós que recebem dados do celular, primeiro é preciso prepará
     * Dentre os sensores, selecione apenas "Accelerometer", "Magnetic field" e "Gyroscope"
 * Altere "Video preferences" para as opções desejadas. Uma "quality" muito alta pode levar a um delay na imagem, porém uma muito baixa pode gerar imagens com qualidade muito baixa
 * Se quiser manter a transmissão funcionando enquanto utiliza outros aplicativos, em "Optional permissions" selecione "Allow streaming in background"
-* Inicie a transmissão em "Start server". Irá aparecer na parte inferior da imagem o endereço IP, como "http://192.168.x.xx:8080". Anote apenas os números "192.168.x.xx"
+* Inicie a transmissão em "Start server". Irá aparecer na parte inferior da imagem o endereço IP, como, por exemplo, "http://192.168.x.xx:8080". Anote apenas os números "192.168.x.xx"
    * É recomendável alterar o endereço IP do celular para um IP fixo, para evitar precisar pegar o endereço toda vez que for utilizar
    * Observe que, enquanto a transmissão estiver ocorrendo, você terá um uso de bateria mais elevado
 * Inicie o nó desejado
