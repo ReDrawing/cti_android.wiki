@@ -9,6 +9,7 @@ Para utilizar os nós que recebem dados do celular, primeiro é preciso prepará
 * Se quiser manter a transmissão funcionando enquanto utiliza outros aplicativos, em "Optional permissions" selecione "Allow streaming in background"
 * Inicie a transmissão em "Start server". Irá aparecer na parte inferior da imagem o endereço IP, como "http://192.168.x.xx:8080". Anote apenas os números "192.168.x.xx"
    * É recomendável alterar o endereço IP do celular para um IP fixo, para evitar precisar pegar o endereço toda vez que for utilizar
+   * Observe que, enquanto a transmissão estiver ocorrendo, você terá um uso de bateria mais elevado
 * Inicie o nó desejado
 * Altere o parâmetro "ip" do nó para o endereço que você anotou
    * Por exemplo, para alterar o ip do nó "/imu_receiver": `ros2 param set /imu_receiver ip numero_anotado`
