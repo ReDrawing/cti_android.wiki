@@ -13,4 +13,4 @@ Para utilizar os nós que recebem dados do celular, primeiro é preciso prepará
 * Altere o parâmetro "ip" do nó para o endereço que você anotou
    * Por exemplo, para alterar o ip do nó "/imu_receiver": `ros2 param set /imu_receiver ip numero_anotado`
    * Coloque o endereço sem o "http://" e sem a porta "8080"
-* 
+* Agora, você já deve estar recebendo os dados do celular e publicando eles nos tópicos correspondentes!
